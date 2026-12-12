@@ -1,0 +1,7 @@
+name = "bitchord-monochrome-addon"
+main = "src/index.ts"
+compatibility_date = "2026-12-12"
+workers_dev = true
+
+[observability]
+enabled = true
